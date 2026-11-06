@@ -47,6 +47,18 @@
       "size": 41908714,
       "name": "Homelander",
       "reason": "Replaced by a fixed version for the current patch, which the next update brings in."
+    },
+    {
+      "sha": "f7ff45db39ada819b281f884c8f7fecb3238d1ae",
+      "size": 8314253,
+      "name": "Blood Queen Fiora",
+      "reason": "Removed: LTK Manager refuses it as a skin hack, as its base model uses another skin's mesh."
+    },
+    {
+      "sha": "3424c589461f194a5c5385aead316283c190a64b",
+      "size": 10322104,
+      "name": "Demon of Lightning Talon",
+      "reason": "Removed: LTK Manager refuses it as a skin hack, as its base model uses another skin's mesh."
     }
   ]
 }
