@@ -61,36 +61,6 @@
       "reason": "Removed: LTK Manager refuses it as a skin hack, as its base model uses another skin's mesh."
     },
     {
-      "sha": "2a127b55d14840318816c71885e2677f701cf59f",
-      "size": 24514850,
-      "name": "Angel Hecarim",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (2 asset(s), e.g. no donor slot can hold its 16777344 bytes)."
-    },
-    {
-      "sha": "915f9918a321044a16085b2987a49b2dc227dfa2",
-      "size": 39263186,
-      "name": "Ashen Knights Yone",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (6 asset(s), e.g. no donor slot can host package|host|67061be23acda7b6 (67108992 B))."
-    },
-    {
-      "sha": "f168f02d0879e4947190ae13adafeec44142fba9",
-      "size": 13476791,
-      "name": "Batman",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (4 asset(s), e.g. it does not fit its 2176-byte slot)."
-    },
-    {
-      "sha": "2b57301629f0ab3280148fd063b9e10da99a909d",
-      "size": 9400932,
-      "name": "Bee Poro Tahm Kench",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (2 asset(s), e.g. it does not fit its 2176-byte slot)."
-    },
-    {
-      "sha": "522265bb04f46f4eb0f1fed8e7b0be65580f0dd5",
-      "size": 13993257,
-      "name": "Big Smoke Nasus",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (3 asset(s), e.g. package|c9948d2368d2f769: 3297628 B do not leave room in a 48-byte uncompressed slot)."
-    },
-    {
       "sha": "f925932352ba465e4a9b23aa9c8dccb7039a6b29",
       "size": 45207707,
       "name": "Boba Fett",
@@ -109,22 +79,10 @@
       "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (4 asset(s), e.g. it does not fit its 6167-byte slot)."
     },
     {
-      "sha": "1cdde2166a978831c60a74e7e8ed775b85833cdb",
-      "size": 41134166,
-      "name": "Demon Goddess",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (2 asset(s), e.g. it does not fit its 86252-byte slot)."
-    },
-    {
       "sha": "a235b543f058712d80949280f6cd20191d10912e",
       "size": 11981062,
       "name": "Fallen Star Jinx",
       "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (1 asset(s), e.g. package|7d8c25b9bf88d865: the linked stub does not fit its slot)."
-    },
-    {
-      "sha": "c259418d5446dda8a5c09cbba3c994f82f3e2401",
-      "size": 7347652,
-      "name": "Gengar Tahm Kench",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (1 asset(s), e.g. it does not fit its 86252-byte slot)."
     },
     {
       "sha": "366ae9fe4c48c839ff25ce3ea694d49446535dad",
@@ -139,28 +97,10 @@
       "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (4 asset(s), e.g. no donor slot can hold its 15573193 bytes)."
     },
     {
-      "sha": "4c75234d2814590ab0c25a3635dd792e3e2be497",
-      "size": 20233810,
-      "name": "Gragessa",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (1 asset(s), e.g. package|c9df7c4a76395483: 4901 compressed bytes do not fit the slot budget 4864)."
-    },
-    {
-      "sha": "0fd5105117fdae85c6fc212d24c2607e62edc429",
-      "size": 15150957,
-      "name": "Guts",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (1 asset(s), e.g. it does not fit its 86252-byte slot)."
-    },
-    {
       "sha": "c68862766656014bf896d4afda6cd50acf5f45b1",
       "size": 38061300,
       "name": "Guts Tryndamere",
       "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (3 asset(s), e.g. no donor slot can host package|host|63e741a2fe9c5874 (7375493 B))."
-    },
-    {
-      "sha": "2e2a77f12816342276be4ef4e757e059b19017de",
-      "size": 33292385,
-      "name": "Heretic of The False Moon Viktor",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (5 asset(s), e.g. it does not fit its 2176-byte slot)."
     },
     {
       "sha": "804472c3159a4f0e5343e9ce53f2700bac0db714",
@@ -169,28 +109,10 @@
       "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (10 asset(s), e.g. no donor slot can hold its 16777344 bytes)."
     },
     {
-      "sha": "023dc95023cf1dbad58b542c3fce1cfc0e251607",
-      "size": 23541625,
-      "name": "Igris Trundle",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (1 asset(s), e.g. no donor slot can hold its 16777344 bytes)."
-    },
-    {
       "sha": "a3585b5be8698696065ce5eddd7d6155df31cabe",
       "size": 26461684,
       "name": "Itachi",
       "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (3 asset(s), e.g. no donor slot can hold its 21440202 bytes)."
-    },
-    {
-      "sha": "2d370b54554bde24628898ef7d3db816da4f1631",
-      "size": 12235076,
-      "name": "Itachi Brand",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (1 asset(s), e.g. no donor slot can hold its 16777344 bytes)."
-    },
-    {
-      "sha": "e0c4143d0fba0529951ba249d1a410fcf82a4858",
-      "size": 17493966,
-      "name": "Majin SuperBuu Zac",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (5 asset(s), e.g. it does not fit its 4224-byte slot)."
     },
     {
       "sha": "2db361880e2609137e41b85a0cbf22a6ec05c4fd",
@@ -211,64 +133,16 @@
       "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (9 asset(s), e.g. no donor slot can hold its 5592560 bytes)."
     },
     {
-      "sha": "bf91370d415dd366e43ae86b4ea70b77dc36d724",
-      "size": 11788763,
-      "name": "Spiderman",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (1 asset(s), e.g. package|82f19c9536e6423d: 7300 compressed bytes do not fit the slot budget 7232)."
-    },
-    {
-      "sha": "a28b56eb5a062f2bef429086906f995c863b5b94",
-      "size": 9647761,
-      "name": "Steevessa",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (1 asset(s), e.g. package|c9df7c4a76395483: 4901 compressed bytes do not fit the slot budget 4864)."
-    },
-    {
-      "sha": "fd162185cb525b8b61413487c0d862f62aa1a1c9",
-      "size": 12443203,
-      "name": "Sukuna Ryze",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (3 asset(s), e.g. it does not fit its 4224-byte slot)."
-    },
-    {
       "sha": "a0a737a8ac75eda4f02723e43e09963ba43cef26",
       "size": 21745169,
       "name": "Sukuna Sylas",
       "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (1 asset(s), e.g. no donor slot can hold its 15808116 bytes)."
     },
     {
-      "sha": "1e6fc4107fea8a12bc9e5521990656bea6191236",
-      "size": 6220985,
-      "name": "The Enderman Fiddlesticks",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (1 asset(s), e.g. package|ea6df0505367e23e: 4125 compressed bytes do not fit the slot budget 3968)."
-    },
-    {
-      "sha": "2968391c2bea4d0bed24b01572971f70fbe02c5a",
-      "size": 7414794,
-      "name": "The Iron Golem Mordekaiser",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (6 asset(s), e.g. no donor slot can host package|host|ce9e0e1ab6ba8072 (4194432 B))."
-    },
-    {
-      "sha": "cf51bf4faba9ff2179b5a079c47c876756546aca",
-      "size": 9704190,
-      "name": "Tung Tung Sahur Nasus",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (1 asset(s), e.g. package|719de424664de6e5: the linked stub does not fit its slot)."
-    },
-    {
-      "sha": "95ffb515608ae6aef2f3933e1009fdadab7d491c",
-      "size": 22449269,
-      "name": "Tusk",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (3 asset(s), e.g. no donor slot can hold its 4194432 bytes)."
-    },
-    {
       "sha": "6157719cc26ea0313e92ff124ed578d751cf15a2",
       "size": 28374076,
       "name": "Yumeko",
       "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (2 asset(s), e.g. no donor slot can hold its 16280266 bytes)."
-    },
-    {
-      "sha": "98356e9fe7b09a1e5056a65ba3b8582f0e73b726",
-      "size": 5521259,
-      "name": "Zenitsu Master Yi",
-      "reason": "Removed: cannot be placed cleanly by Umbra's native patcher (1 asset(s), e.g. no donor slot can hold its 16777344 bytes)."
     },
     {
       "sha": "0503153562083094e98a69cde6e75c8e09e971bd",
